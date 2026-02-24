@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thực hành DOM - Landing Page</title>
+    <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+
+    <header>
+        <nav id="main-nav">
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+                Edu<span>Code</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="nav-item">CORE_SYSTEM</a></li>
+                <li><a href="#" class="nav-item">PROTOCOLS</a></li>
+                <li><a href="#" class="nav-item">TERMINAL</a></li>
+            </ul>
+            <button id="theme-toggle" aria-label="Toggle Theme">
+                <div class="icon-wrapper">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2"></path>
+                        <path d="M12 20v2"></path>
+                        <path d="M4.93 4.93l1.41 1.41"></path>
+                        <path d="M17.66 17.66l1.41 1.41"></path>
+                        <path d="M2 12h2"></path>
+                        <path d="M20 12h2"></path>
+                        <path d="M6.34 17.66l-1.41 1.41"></path>
+                        <path d="M19.07 4.93l-1.41 1.41"></path>
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                    </svg>
+                </div>
+                <span>MODE_SWITCH</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+        <h1 id="main-title">Build_ <br>The_Future</h1>
+        <p>Decentralized project-based learning for the next generation of engineers. Master the stack through real-world implementation.</p>
+        <button id="cta-button">INITIALIZE_SESSION</button>
+    </section>
+
+    <section class="courses-container">
+        <h2 class="courses-count">Active_Protocols [01]</h2>
+        <div class="course-list" id="course-list">
+            <div class="course-card">
+                <div class="card-tag">v1.0.4</div>
+                <h3>JavaScript_Core</h3>
+                <p>Advanced DOM manipulation, asynchronous patterns, and engine optimization.</p>
+                <button class="buy-btn">REGISTER_NODE</button>
+            </div>
+        </div>
+        <button id="add-course-btn">COMPILE_NEW_NODE</button>
+
+        <form id="add-course-form" class="hidden">
+            <div class="form-header">
+                <h3>NEW_NODE_ENTRY</h3>
+                <span class="close-form-btn">&times;</span>
+            </div>
+            <div class="form-group">
+                <input type="text" id="course-name" placeholder="NODE_IDENTIFIER" required>
+                <input type="text" id="course-desc" placeholder="NODE_DESCRIPTION" required>
+            </div>
+            <div class="form-actions">
+                <button type="button" class="cancel-btn">CANCEL</button>
+                <button type="submit" class="submit-btn">EXECUTE_DEPLOY</button>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="status-indicator">
+                <span class="pulse"></span> SYSTEM_STABLE: V2.0.4
+            </div>
+            <p>&copy; 2024 EduCode_Terminal. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">GITHUB</a>
+                <a href="#">DOCS</a>
+                <a href="#">LICENSE</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
